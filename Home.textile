@@ -6,7 +6,7 @@ h2. Contrib Middleware
   * "connect-rpx":http://github.com/xrd/connect-rpx -- Janrain rpx / engage support
   * "connect-assetmanager":http://github.com/mape/connect-assetmanager -- Assetmanager which allows you to group/minify/manipulate your css/javascript.
   * "quip":http://github.com/caolan/quip -- Chainable HTTP response API
-  * "connect-timeout":http://github.com/LearnBoost/connect-timeout -- Simple reponse timeouts middleware
+  * "connect-timeout":http://github.com/LearnBoost/connect-timeout -- Simple response timeouts middleware
 
 h2. Session Stores
 
