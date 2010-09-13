@@ -8,6 +8,7 @@ h2. Contrib Middleware
   * "quip":http://github.com/caolan/quip -- Chainable HTTP response API
   * "connect-timeout":http://github.com/LearnBoost/connect-timeout -- Simple response timeouts middleware
   * "dispatch":http://github.com/caolan/dispatch -- Regular expression URL dispatcher
+  * "connect-jsonrpc":http://github.com/visionmedia/connect-jsonrpc -- JSON-RPC 2.0 connect middleware
 
 h2. Session Stores
 
