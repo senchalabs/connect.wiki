@@ -2,6 +2,7 @@ h2. Contrib Middleware
 
   * "connect-form":http://visionmedia.github.com/connect-form/ -- urlencoded / multipart form parsing middleware
   * "connect-basic-auth":http://github.com/sr/connect-basic-auth -- Basic auth support
+  * "connect-auth":http://github.com/ciaranj/connect-auth -- Authentication middleware (HTTP Basic/Digest, Twitter, Facebook, Yahoo etc.) [Direct port of express-auth WiP]
   * "connect-rpx":http://github.com/xrd/connect-rpx -- Janrain rpx / engage support
   * "connect-assetmanager":http://github.com/mape/connect-assetmanager -- Assetmanager which allows you to group/minify/manipulate your css/javascript.
   * "quip":http://github.com/caolan/quip -- Chainable HTTP response API
