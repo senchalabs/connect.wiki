@@ -7,6 +7,7 @@ h2. Contrib Middleware
   * "connect-assetmanager":http://github.com/mape/connect-assetmanager -- Assetmanager which allows you to group/minify/manipulate your css/javascript.
   * "quip":http://github.com/caolan/quip -- Chainable HTTP response API
   * "connect-timeout":http://github.com/LearnBoost/connect-timeout -- Simple response timeouts middleware
+  * "dispatch":http://github.com/caolan/dispatch -- Regular expression URL dispatcher
 
 h2. Session Stores
 
