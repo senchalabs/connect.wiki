@@ -1,11 +1,14 @@
 h2. Contrib Middleware
 
   * "connect-form":http://visionmedia.github.com/connect-form/ -- urlencoded / multipart form parsing middleware
-  * "connect-redis":http://github.com/visionmedia/connect-redis -- Redis session store
   * "connect-basic-auth":http://github.com/sr/connect-basic-auth -- Basic auth support
-  * "quip":http://github.com/caolan/quip -- Chainable HTTP response API
   * "connect-rpx":http://github.com/xrd/connect-rpx -- Janrain rpx / engage support
- * "connect-assetmanager":http://github.com/mape/connect-assetmanager -- Assetmanager which allows you to group/minify/manipulate your css/javascript.
+  * "connect-assetmanager":http://github.com/mape/connect-assetmanager -- Assetmanager which allows you to group/minify/manipulate your css/javascript.
+  * "quip":http://github.com/caolan/quip -- Chainable HTTP response API
+
+h2. Session Stores
+
+    * "connect-redis":http://github.com/visionmedia/connect-redis -- Redis session store
 
 h2. Articles
 
