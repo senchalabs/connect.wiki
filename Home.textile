@@ -1,9 +1,8 @@
-
 h2. Contrib Middleware
 
   * "connect-form":http://visionmedia.github.com/connect-form/ -- urlencoded / multipart form parsing middleware
   * "connect-basic-auth":http://github.com/sr/connect-basic-auth -- Basic auth support
-
+  * "quip":http://github.com/caolan/quip -- Chainable HTTP response API
 h2. Articles
 
   * "Middlware for NodeJS":http://tjholowaychuk.com/post/664516126/connect-middleware-for-nodejs - Connect introduction and performance benchmarks
