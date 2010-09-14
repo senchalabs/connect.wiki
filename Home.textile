@@ -12,6 +12,10 @@ h2. Session Stores
     * "nstore-session":http://github.com/creationix/nstore-session -- nStore session store
     * "connect-redis":http://github.com/visionmedia/connect-redis -- Redis session store
 
+h2. Software Built With Connect
+
+  * "Express":http://expressjs.com -- Sinatra inspired framework
+
 h2. Articles
 
   * "Middlware for NodeJS":http://tjholowaychuk.com/post/664516126/connect-middleware-for-nodejs - Connect introduction and performance benchmarks
