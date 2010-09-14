@@ -17,4 +17,4 @@ h2. Articles
 
 h2. Contributing
 
-We welcome patches, but since connect is to be a base for larger projects that are aimes for enterprise use, we require a signed "CLA":extjs.github.com/Connect/Connect%20Individual%20CLA.pdf just to clarify things.
+We welcome patches, but since connect is to be a base for larger projects that are aimes for enterprise use, we require a signed "CLA":http://extjs.github.com/Connect/Connect%20Individual%20CLA.pdf just to clarify things.
