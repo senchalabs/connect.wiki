@@ -13,6 +13,7 @@ h2. Session Stores
 
     * "nstore-session":http://github.com/creationix/nstore-session -- nStore session store
     * "connect-redis":http://github.com/visionmedia/connect-redis -- Redis session store
+    * "connect-mongo":http://gist.github.com/503680 -- MongoDB session store
     * "cookie-sessions":http://github.com/caolan/cookie-sessions -- Secure cookie-based session store
 
 h2. Software Built With Connect
