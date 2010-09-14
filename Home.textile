@@ -8,6 +8,7 @@ h2. Contrib Middleware
 
 h2. Session Stores
 
+    * "nstore-session":http://github.com/creationix/nstore-session -- nStore session store
     * "connect-redis":http://github.com/visionmedia/connect-redis -- Redis session store
 
 h2. Articles
