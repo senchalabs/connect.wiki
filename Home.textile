@@ -11,6 +11,7 @@ h2. Contrib Middleware
   * "connect-jsonrpc":http://github.com/visionmedia/connect-jsonrpc -- JSON-RPC 2.0 connect middleware
   * "connect-cors":http://github.com/antono/connect-cors - Support for cross origin AJAX requests ("CORS Spec":http://www.w3.org/TR/cors/)
   * "connect-jsonp":http://github.com/steelThread/connect-jsonp -- JSONP middleware
+  * "trust-reverse-proxy":http://github.com/zazengo/trust-reverse-proxy - Trust (SSL) connections coming from (a) specific reverse prox(y)(ies)
 
 h2. Session Stores
 
