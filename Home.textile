@@ -1,5 +1,5 @@
 h2. Contrib Middleware
-  * "connect-i18n": https://github.com/masylum/connect-i18n/ -- Detect browser language and set up a locale
+  * "connect-i18n":https://github.com/masylum/connect-i18n/ -- Detect browser language and set up a locale
   * "connect-form":http://visionmedia.github.com/connect-form/ -- urlencoded / multipart form parsing middleware
   * "connect-basic-auth":http://github.com/sr/connect-basic-auth -- Basic auth support
   * "connect-auth":http://github.com/ciaranj/connect-auth -- Authentication middleware (HTTP Basic/Digest, Twitter, Facebook, Yahoo, Github, FourSquare, Janrain/RPX etc.) [Direct port of express-auth]
