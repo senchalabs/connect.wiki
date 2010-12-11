@@ -13,7 +13,8 @@ h2. Contrib Middleware
   * "connect-jsonp":http://github.com/steelThread/connect-jsonp -- JSONP middleware
   * "trust-reverse-proxy":http://github.com/zazengo/trust-reverse-proxy - Trust (SSL) connections coming from (a) specific reverse prox(y)(ies)
   * "connect-diffable":https://github.com/plotnikoff/connect-diffable -- middleware that implements Google's Diffable client-side static files patching technique.
-h2.Session Stores
+
+h2. Session Stores
     * "nstore-session":http://github.com/creationix/nstore-session -- nStore session store
     * "connect-redis":http://github.com/visionmedia/connect-redis -- Redis session store
     * "connect-mongodb":http://github.com/masylum/connect-mongodb -- MongoDB session store
