@@ -9,10 +9,11 @@ h2. Contrib Middleware
   * "connect-timeout":http://github.com/LearnBoost/connect-timeout -- Simple response timeouts middleware
   * "dispatch":http://github.com/caolan/dispatch -- Regular expression URL dispatcher
   * "connect-jsonrpc":http://github.com/visionmedia/connect-jsonrpc -- JSON-RPC 2.0 connect middleware
-  * "connect-cors":http://github.com/antono/connect-cors - Support for cross origin AJAX requests ("CORS Spec":http://www.w3.org/TR/cors/)
+  * "connect-cors":http://github.com/antono/connect-cors -- Support for cross origin AJAX requests ("CORS Spec":http://www.w3.org/TR/cors/)
   * "connect-jsonp":http://github.com/steelThread/connect-jsonp -- JSONP middleware
-  * "trust-reverse-proxy":http://github.com/zazengo/trust-reverse-proxy - Trust (SSL) connections coming from (a) specific reverse prox(y)(ies)
+  * "trust-reverse-proxy":http://github.com/zazengo/trust-reverse-proxy -- Trust (SSL) connections coming from (a) specific reverse prox(y)(ies)
   * "connect-diffable":https://github.com/plotnikoff/connect-diffable -- middleware that implements Google's Diffable client-side static files patching technique.
+  * "connect-sts":https://github.com/AF83/connect-sts -- Add "Strict-Transport-Security" header via a connect middleware.
 
 h2. Session Stores
     * "nstore-session":http://github.com/creationix/nstore-session -- nStore session store
