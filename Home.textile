@@ -19,6 +19,7 @@ h2. Session Stores
     * "nstore-session":http://github.com/creationix/nstore-session -- nStore session store
     * "connect-redis":http://github.com/visionmedia/connect-redis -- Redis session store
     * "connect-mongodb":http://github.com/masylum/connect-mongodb -- MongoDB session store
+    * "connect-couchdb":http://github.com/tdebarochez/connect-couchdb -- CouchDB session store
     * "cookie-sessions":http://github.com/caolan/cookie-sessions -- Secure cookie-based session store
 
 h2. Software Built With Connect
