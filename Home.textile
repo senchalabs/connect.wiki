@@ -16,6 +16,7 @@ h2. Contrib Middleware
   * "connect-diffable":https://github.com/plotnikoff/connect-diffable -- middleware that implements Google's Diffable client-side static files patching technique.
   * "connect-sts":https://github.com/AF83/connect-sts -- Add "Strict-Transport-Security" header via a connect middleware.
   * "connect-cache":https://github.com/tdebarochez/connect-cache -- simple caching system
+  * "connect-proxy":https://github.com/gonsfx/connect-proxy -- retrieve originating ip/host values when proxying to your connect app
 
 h2. Session Stores
     * "nstore-session":http://github.com/creationix/nstore-session -- nStore session store
