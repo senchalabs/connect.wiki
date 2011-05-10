@@ -17,6 +17,7 @@ h2. Contrib Middleware
   * "connect-sts":https://github.com/AF83/connect-sts -- Add "Strict-Transport-Security" header via a connect middleware.
   * "connect-cache":https://github.com/tdebarochez/connect-cache -- simple caching system
   * "connect-proxy":https://github.com/gonsfx/connect-proxy -- retrieve originating ip/host values when proxying to your connect app
+  * "komainu":https://github.com/mrmarbles/komainu -- Lightweight, evented security middleware
 
 h2. Session Stores
     * "nstore-session":http://github.com/creationix/nstore-session -- nStore session store
