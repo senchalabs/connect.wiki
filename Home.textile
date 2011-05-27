@@ -19,7 +19,7 @@ h2. Contrib Middleware
   * "connect-proxy":https://github.com/gonsfx/connect-proxy -- retrieve originating ip/host values when proxying to your connect app
   * "komainu":https://github.com/mrmarbles/komainu -- Lightweight, evented security middleware
   * "connect-no-www":https://github.com/vincentwoo/connect-no-www -- Super simple no-www redirection
-  * "connect-select":https://github.com/lloyd/connect-select -- Server side filtering of JSON documents using JSONSelect 
+  * "connect-select":https://github.com/lloyd/connect-select -- Server side filtering of JSON documents using "JSONSelect":http://jsonselect.org
 
 h2. Session Stores
     * "nstore-session":http://github.com/creationix/nstore-session -- nStore session store
