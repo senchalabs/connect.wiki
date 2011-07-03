@@ -39,6 +39,3 @@ h2. Articles
 
   * "Middleware for NodeJS":http://tjholowaychuk.com/post/664516126/connect-middleware-for-nodejs - Connect introduction and performance benchmarks
 
-h2. Contributing
-
-We welcome patches, but since connect is to be a base for larger projects that are aimed for enterprise use, we require a signed "CLA":http://extjs.github.com/Connect/Connect%20Individual%20CLA.pdf just to clarify things.
