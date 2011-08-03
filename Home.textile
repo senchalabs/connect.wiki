@@ -21,6 +21,7 @@ h2. Contrib Middleware
   * "komainu":https://github.com/mrmarbles/komainu -- Lightweight, evented security middleware
   * "quip":http://github.com/caolan/quip -- Chainable HTTP response API
   * "trust-reverse-proxy":https://github.com/bartt/trust-reverse-proxy -- Trust (SSL) connections coming from (a) specific reverse prox(y)(ies)
+  * "uglify-js-middleware":https://github.com/JakeWharton/uglify-js-middleware -- middleware which will automatically uglify (compress) your JS files
 
 h2. Session Stores
     * "connect-couchdb":http://github.com/tdebarochez/connect-couchdb -- CouchDB session store
