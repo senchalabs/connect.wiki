@@ -37,6 +37,7 @@ h2. Session Stores
 h2. Software Built With Connect
 
   * "Express":http://expressjs.com -- Sinatra inspired framework
+  * "SocketStream":https://github.com/socketstream
 
 h2. Articles
 
