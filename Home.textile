@@ -26,6 +26,7 @@ h2. Contrib Middleware
   * "trust-reverse-proxy":https://github.com/bartt/trust-reverse-proxy -- Trust (SSL) connections coming from (a) specific reverse prox(y)(ies)
   * "uglify-js-middleware":https://github.com/JakeWharton/uglify-js-middleware -- middleware which will automatically uglify (compress) your JS files
   * "parted":https://github.com/chjj/parted -- Streaming body parser (JSON, multipart, etc)
+  * "node-404project":https://github.com/jolira/node-404project -- Track the bad guys using the http://www.dshield.org/tools/404project.html.
 
 h2. Session Stores
     * "connect-couchdb":http://github.com/tdebarochez/connect-couchdb -- CouchDB session store
@@ -44,4 +45,3 @@ h2. Software Built With Connect
 h2. Articles
 
   * "Middleware for NodeJS":http://tjholowaychuk.com/post/664516126/connect-middleware-for-nodejs - Connect introduction and performance benchmarks
-
