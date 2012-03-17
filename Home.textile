@@ -14,11 +14,13 @@ h2. Contrib Middleware
   * "connect-i18n":https://github.com/masylum/connect-i18n/ -- Detect browser language and set up a locale
   * "connect-jsonp":http://github.com/steelThread/connect-jsonp -- JSONP middleware
   * "connect-jsonrpc":http://github.com/visionmedia/connect-jsonrpc -- JSON-RPC 2.0 connect middleware
+  * "connect-lrdd":https://github.com/jaredhanson/connect-lrdd -- Link-based Resource Descriptor Document (LRDD) middleware
   * "connect-no-www":https://github.com/vincentwoo/connect-no-www -- Super simple no-www redirection
   * "connect-proxy":https://github.com/gonsfx/connect-proxy -- retrieve originating ip/host values when proxying to your connect app
   * "connect-rpx":http://github.com/xrd/connect-rpx -- Janrain rpx / engage support
   * "connect-select":https://github.com/lloyd/connect-select -- Server side filtering of JSON responses using "JSONSelect":http://jsonselect.org
   * "connect-sts":https://github.com/AF83/connect-sts -- Add "Strict-Transport-Security" header via a connect middleware.
+  * "connect-swd":https://github.com/jaredhanson/connect-swd -- Simple Web Discovery (SWD) middleware
   * "connect-timeout":http://github.com/LearnBoost/connect-timeout -- Simple response timeouts middleware
   * "dispatch":http://github.com/caolan/dispatch -- Regular expression URL dispatcher
   * "komainu":https://github.com/mrmarbles/komainu -- Lightweight, evented security middleware
