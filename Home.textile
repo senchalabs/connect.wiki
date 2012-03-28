@@ -47,6 +47,7 @@ h2. Software Built With Connect
   * "Express":http://expressjs.com -- Sinatra inspired framework
   * "Locomotive":http://locomotivejs.org -- Ruby on Rails inspired framework
   * "SocketStream":https://github.com/socketstream
+  * "RailwayJS":http://railwayjs.com/ -- Ruby on Rails inspired framework
 
 h2. Articles
 
