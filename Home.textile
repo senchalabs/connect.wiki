@@ -51,6 +51,7 @@ h2. Software Built With Connect
   * "Locomotive":http://locomotivejs.org -- Ruby on Rails inspired framework
   * "SocketStream":https://github.com/socketstream
   * "RailwayJS":http://railwayjs.com/ -- Ruby on Rails inspired framework
+  * "Chilly":http://chillyframework.com/ -- HTML 5 game development platform
 
 h2. Articles
 
