@@ -38,6 +38,7 @@ h2. Contrib Middleware
 h2. Session Stores
     * "connect-couchdb":http://github.com/tdebarochez/connect-couchdb -- CouchDB session store
     * "connect-memcached":http://github.com/balor/connect-memcached -- Memcached session store
+    * "connect-mongo":http://github.com/kcbanner/connect-mongo -- MongoDB session store
     * "connect-mongodb":http://github.com/masylum/connect-mongodb -- MongoDB session store
     * "connect-mysql":http://github.com/nathan-lafreniere/connect-mysql -- MySQL session store
     * "connect-redis":http://github.com/visionmedia/connect-redis -- Redis session store
