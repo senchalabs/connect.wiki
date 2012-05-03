@@ -6,6 +6,7 @@ h2. Contrib Middleware
   * "connect-cache":https://github.com/tdebarochez/connect-cache -- simple caching system
   * "connect-cors":http://github.com/antono/connect-cors -- Support for cross origin AJAX requests ("CORS Spec":http://www.w3.org/TR/cors/)
   * "connect-diffable":https://github.com/plotnikoff/connect-diffable -- middleware that implements Google's Diffable client-side static files patching technique.
+  * "connect-dynJson":https://github.com/futjikato/connect-dynJson -- router specialized to render data as json
   * "connect-flash":https://github.com/jaredhanson/connect-flash -- flash message middleware
   * "connect-form":http://visionmedia.github.com/connect-form/ -- urlencoded / multipart form parsing middleware
   * "connect-useragent":https://github.com/visionmedia/connect-useragent -- tiny middleware to expose user-agent information as req.agent
