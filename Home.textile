@@ -24,6 +24,7 @@ h2. Contrib Middleware
   * "connect-sts":https://github.com/AF83/connect-sts -- Add "Strict-Transport-Security" header via a connect middleware.
   * "connect-swd":https://github.com/jaredhanson/connect-swd -- Simple Web Discovery (SWD) middleware
   * "connect-timeout":http://github.com/LearnBoost/connect-timeout -- Simple response timeouts middleware
+  * "connect-views":https://github.com/eldargab/connect-views -- Serve your jades, markdowns, styluses, etc like a static files
   * "dispatch":http://github.com/caolan/dispatch -- Regular expression URL dispatcher
   * "komainu":https://github.com/mrmarbles/komainu -- Lightweight, evented security middleware
   * "passport":https://github.com/jaredhanson/passport -- simple, unobtrusive authentication framework
