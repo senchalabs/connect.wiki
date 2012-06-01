@@ -36,6 +36,7 @@ h2. Contrib Middleware
   * "locale":https://github.com/jed/locale -- Browser locale negotiation for use with l10n
   * "cookies":https://github.com/jed/cookies -- Signed and unsigned cookies using key rotation
   * "less":https://github.com/emberfeather/less.js-middleware -- LESS css middleware
+  * "helmet":https://github.com/evilpacket/helmet -- Collection of middleware for security headers
 
 h2. Session Stores
     * "connect-couchdb":http://github.com/tdebarochez/connect-couchdb -- CouchDB session store
