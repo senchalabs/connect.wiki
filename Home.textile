@@ -1,5 +1,6 @@
 h2. Contrib Middleware
   * "connect-airbrake":http://github.com/thegoleffect/connect-airbrake -- Airbrake error reporting auto-setup middleware.
+  * "connect-assets":https://github.com/TrevorBurnham/connect-assets -- Transparent file compilation and dependency management for Node's connect framework in the spirit of the Rails 3.1 asset pipeline.
   * "connect-assetmanager":http://github.com/mape/connect-assetmanager -- Assetmanager which allows you to group/minify/manipulate your css/javascript.
   * "connect-auth":http://github.com/ciaranj/connect-auth -- Authentication middleware (HTTP Basic/Digest, Twitter, Facebook, Yahoo, Github, FourSquare, Janrain/RPX, custom oauth provider etc.) 
   * "connect-basic-auth":http://github.com/sr/connect-basic-auth -- Basic auth support
