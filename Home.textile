@@ -25,6 +25,7 @@ h2. Contrib Middleware
   * "connect-render":https://github.com/fengmk2/connect-render -- Template render helper using "ejs":https://github.com/visionmedia/ejs.
   * "connect-select":https://github.com/lloyd/connect-select -- Server side filtering of JSON responses using "JSONSelect":http://jsonselect.org
   * "connect-server":https://github.com/jaredhanson/connect-powered-by -- Sets or removes Server header
+  * "connect-slashes":https://github.com/avinoamr/connect-slashes -- Appends trailing slashes to request urls
   * "connect-sts":https://github.com/AF83/connect-sts -- Add "Strict-Transport-Security" header via a connect middleware.
   * "connect-swd":https://github.com/jaredhanson/connect-swd -- Simple Web Discovery (SWD) middleware
   * "connect-timeout":http://github.com/LearnBoost/connect-timeout -- Simple response timeouts middleware
