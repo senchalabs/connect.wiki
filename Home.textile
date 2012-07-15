@@ -22,6 +22,7 @@ h2. Contrib Middleware
   * "connect-proxy":https://github.com/gonsfx/connect-proxy -- retrieve originating ip/host values when proxying to your connect app
   * "connect-powered-by":https://github.com/jaredhanson/connect-powered-by -- Sets or removes X-Powered-By header
   * "connect-rpx":http://github.com/xrd/connect-rpx -- Janrain rpx / engage support
+  * "connect-redirection":https://github.com/jaredhanson/connect-redirection -- adds res.redirect() capability
   * "connect-render":https://github.com/fengmk2/connect-render -- Template render helper using "ejs":https://github.com/visionmedia/ejs.
   * "connect-select":https://github.com/lloyd/connect-select -- Server side filtering of JSON responses using "JSONSelect":http://jsonselect.org
   * "connect-server":https://github.com/jaredhanson/connect-powered-by -- Sets or removes Server header
