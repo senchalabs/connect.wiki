@@ -47,6 +47,7 @@ h2. Contrib Middleware
   * "connect-b2g":https://github.com/topliceanu/connect-b2g -- delivers an Open Web App manifest file
 
 h2. Session Stores
+    * "connect-cassandra":http://github.com/b2msolutions/connect-cassandra -- Cassandra session store
     * "connect-couchdb":http://github.com/tdebarochez/connect-couchdb -- CouchDB session store
     * "connect-memcached":http://github.com/balor/connect-memcached -- Memcached session store
     * "connect-mongo":http://github.com/kcbanner/connect-mongo -- MongoDB session store
