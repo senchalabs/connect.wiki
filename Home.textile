@@ -1,8 +1,9 @@
 h2. Contrib Middleware
   * "connect-airbrake":http://github.com/thegoleffect/connect-airbrake -- Airbrake error reporting auto-setup middleware.
-  * "connect-assets":https://github.com/TrevorBurnham/connect-assets -- Transparent file compilation and dependency management for Node's connect framework in the spirit of the Rails 3.1 asset pipeline.
   * "connect-assetmanager":http://github.com/mape/connect-assetmanager -- Assetmanager which allows you to group/minify/manipulate your css/javascript.
+  * "connect-assets":https://github.com/TrevorBurnham/connect-assets -- Transparent file compilation and dependency management for Node's connect framework in the spirit of the Rails 3.1 asset pipeline.
   * "connect-auth":http://github.com/ciaranj/connect-auth -- Authentication middleware (HTTP Basic/Digest, Twitter, Facebook, Yahoo, Github, FourSquare, Janrain/RPX, custom oauth provider etc.) 
+  * "connect-b2g":https://github.com/topliceanu/connect-b2g -- delivers an Open Web App manifest file
   * "connect-basic-auth":http://github.com/sr/connect-basic-auth -- Basic auth support
   * "connect-cache":https://github.com/tdebarochez/connect-cache -- simple caching system
   * "connect-compiler":https://github.com/dsc/connect-compiler -- Dynamically recompile derived files (like CoffeeScript to JS, YAML to JSON, or .js to .min.js) at serve-time.
@@ -11,7 +12,6 @@ h2. Contrib Middleware
   * "connect-dynJson":https://github.com/futjikato/connect-dynJson -- router specialized to render data as json
   * "connect-ensure-login":https://github.com/jaredhanson/connect-ensure-login -- ensure that requests are authenticated
   * "connect-flash":https://github.com/jaredhanson/connect-flash -- flash message middleware
-  * "connect-useragent":https://github.com/visionmedia/connect-useragent -- tiny middleware to expose user-agent information as req.agent
   * "connect-googleapps":https://github.com/Shopify/connect-googleapps -- simple Google Apps single sign-on
   * "connect-gzip":https://github.com/nateps/connect-gzip -- Gzipping for static files and dynamic responses
   * "connect-i18n":https://github.com/masylum/connect-i18n/ -- Detect browser language and set up a locale
@@ -19,32 +19,33 @@ h2. Contrib Middleware
   * "connect-jsonrpc":http://github.com/visionmedia/connect-jsonrpc -- JSON-RPC 2.0 connect middleware
   * "connect-lrdd":https://github.com/jaredhanson/connect-lrdd -- Link-based Resource Descriptor Document (LRDD) middleware
   * "connect-no-www":https://github.com/vincentwoo/connect-no-www -- Super simple no-www redirection
-  * "connect-proxy":https://github.com/gonsfx/connect-proxy -- retrieve originating ip/host values when proxying to your connect app
   * "connect-powered-by":https://github.com/jaredhanson/connect-powered-by -- Sets or removes X-Powered-By header
-  * "connect-rpx":http://github.com/xrd/connect-rpx -- Janrain rpx / engage support
+  * "connect-proxy":https://github.com/gonsfx/connect-proxy -- retrieve originating ip/host values when proxying to your connect app
   * "connect-redirection":https://github.com/jaredhanson/connect-redirection -- adds res.redirect() capability
   * "connect-render":https://github.com/fengmk2/connect-render -- Template render helper using "ejs":https://github.com/visionmedia/ejs.
+  * "connect-repl":https://github.com/langpavel/node-connect-repl -- Inject REPL into connect/express as middleware.
+  * "connect-rpx":http://github.com/xrd/connect-rpx -- Janrain rpx / engage support
   * "connect-select":https://github.com/lloyd/connect-select -- Server side filtering of JSON responses using "JSONSelect":http://jsonselect.org
   * "connect-server":https://github.com/jaredhanson/connect-powered-by -- Sets or removes Server header
   * "connect-slashes":https://github.com/avinoamr/connect-slashes -- Trailing slash redirects
   * "connect-sts":https://github.com/AF83/connect-sts -- Add "Strict-Transport-Security" header via a connect middleware.
   * "connect-swd":https://github.com/jaredhanson/connect-swd -- Simple Web Discovery (SWD) middleware
   * "connect-timeout":http://github.com/LearnBoost/connect-timeout -- Simple response timeouts middleware
+  * "connect-useragent":https://github.com/visionmedia/connect-useragent -- tiny middleware to expose user-agent information as req.agent
   * "connect-views":https://github.com/eldargab/connect-views -- Serve your jades, markdowns, styluses, etc like a static files
+  * "cookies":https://github.com/jed/cookies -- Signed and unsigned cookies using key rotation
   * "dispatch":http://github.com/caolan/dispatch -- Regular expression URL dispatcher
+  * "helmet":https://github.com/evilpacket/helmet -- Collection of middleware for security headers
   * "komainu":https://github.com/mrmarbles/komainu -- Lightweight, evented security middleware
+  * "less":https://github.com/emberfeather/less.js-middleware -- LESS css middleware
+  * "locale":https://github.com/jed/locale -- Browser locale negotiation for use with l10n
+  * "node-404project":https://github.com/jolira/node-404project -- Track the bad guys using the "404project":http://www.dshield.org/tools/404project.html.
   * "oauthorize":https://github.com/jaredhanson/oauthorize -- OAuth 1.0 service provider middleware
+  * "parted":https://github.com/chjj/parted -- Streaming body parser (JSON, multipart, etc)
   * "passport":https://github.com/jaredhanson/passport -- simple, unobtrusive authentication framework
   * "quip":http://github.com/caolan/quip -- Chainable HTTP response API
   * "trust-reverse-proxy":https://github.com/bartt/trust-reverse-proxy -- Trust (SSL) connections coming from (a) specific reverse prox(y)(ies)
   * "uglify-js-middleware":https://github.com/JakeWharton/uglify-js-middleware -- middleware which will automatically uglify (compress) your JS files
-  * "parted":https://github.com/chjj/parted -- Streaming body parser (JSON, multipart, etc)
-  * "node-404project":https://github.com/jolira/node-404project -- Track the bad guys using the "404project":http://www.dshield.org/tools/404project.html.
-  * "locale":https://github.com/jed/locale -- Browser locale negotiation for use with l10n
-  * "cookies":https://github.com/jed/cookies -- Signed and unsigned cookies using key rotation
-  * "less":https://github.com/emberfeather/less.js-middleware -- LESS css middleware
-  * "helmet":https://github.com/evilpacket/helmet -- Collection of middleware for security headers
-  * "connect-b2g":https://github.com/topliceanu/connect-b2g -- delivers an Open Web App manifest file
 
 h2. Session Stores
     * "connect-cassandra":http://github.com/b2msolutions/connect-cassandra -- Cassandra session store
