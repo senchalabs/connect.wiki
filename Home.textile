@@ -36,6 +36,7 @@ h2. Contrib Middleware
   * "connect-useragent":https://github.com/visionmedia/connect-useragent -- tiny middleware to expose user-agent information as req.agent
   * "connect-views":https://github.com/eldargab/connect-views -- Serve your jades, markdowns, styluses, etc like a static files
   * "cookies":https://github.com/jed/cookies -- Signed and unsigned cookies using key rotation
+  * "corser":https://github.com/agrueneberg/Corser -- Enable CORS (Cross-Origin Resource Sharing)
   * "dispatch":http://github.com/caolan/dispatch -- Regular expression URL dispatcher
   * "helmet":https://github.com/evilpacket/helmet -- Collection of middleware for security headers
   * "komainu":https://github.com/mrmarbles/komainu -- Lightweight, evented security middleware
