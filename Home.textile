@@ -36,6 +36,7 @@ h2. Contrib Middleware
   * "connect-timeout":http://github.com/LearnBoost/connect-timeout -- Simple response timeouts middleware
   * "connect-useragent":https://github.com/visionmedia/connect-useragent -- tiny middleware to expose user-agent information as req.agent
   * "connect-views":https://github.com/eldargab/connect-views -- Serve your jades, markdowns, styluses, etc like a static files
+  * "connect-sse":https://github.com/superjoe30/connect-sse -- Emit Server-Sent Events (EventSource)
   * "cookies":https://github.com/jed/cookies -- Signed and unsigned cookies using key rotation
   * "corser":https://github.com/agrueneberg/Corser -- Enable CORS (Cross-Origin Resource Sharing)
   * "dispatch":http://github.com/caolan/dispatch -- Regular expression URL dispatcher
