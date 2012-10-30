@@ -18,6 +18,7 @@ h2. Contrib Middleware
   * "connect-googleapps":https://github.com/Shopify/connect-googleapps -- simple Google Apps single sign-on
   * "connect-gzip":https://github.com/nateps/connect-gzip -- Gzipping for static files and dynamic responses
   * "connect-i18n":https://github.com/masylum/connect-i18n/ -- Detect browser language and set up a locale
+  * "connect-jade":https://github.com/Yitsushi/connect-jade -- Jade template render helper
   * "connect-jsonp":http://github.com/steelThread/connect-jsonp -- JSONP middleware
   * "connect-jsonrpc":http://github.com/visionmedia/connect-jsonrpc -- JSON-RPC 2.0 connect middleware
   * "connect-lrdd":https://github.com/jaredhanson/connect-lrdd -- Link-based Resource Descriptor Document (LRDD) middleware
