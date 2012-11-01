@@ -22,6 +22,7 @@ h2. Contrib Middleware
   * "connect-jsonp":http://github.com/steelThread/connect-jsonp -- JSONP middleware
   * "connect-jsonrpc":http://github.com/visionmedia/connect-jsonrpc -- JSON-RPC 2.0 connect middleware
   * "connect-lrdd":https://github.com/jaredhanson/connect-lrdd -- Link-based Resource Descriptor Document (LRDD) middleware
+  * "connect-method-override-get":https://github.com/nfriedly/connect-method-override-get -- a modified methodOverride that also works on GET requests.
   * "connect-mobile-detection":https://github.com/sprice/connect-mobile-detection -- Check useragent for mobile or tablet devices.
   * "connect-no-www":https://github.com/vincentwoo/connect-no-www -- Super simple no-www redirection
   * "connect-powered-by":https://github.com/jaredhanson/connect-powered-by -- Sets or removes X-Powered-By header
