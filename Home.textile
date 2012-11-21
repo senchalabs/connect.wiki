@@ -26,6 +26,7 @@ h2. Contrib Middleware
   * "connect-mobile-detection":https://github.com/sprice/connect-mobile-detection -- Check useragent for mobile or tablet devices.
   * "connect-no-www":https://github.com/vincentwoo/connect-no-www -- Super simple no-www redirection
   * "connect-powered-by":https://github.com/jaredhanson/connect-powered-by -- Sets or removes X-Powered-By header
+  * "connect-ratelimit":https://github.com/dharmafly/connect-ratelimit -- Add rate limiting functionality for requesting client/servers
   * "connect-redirection":https://github.com/jaredhanson/connect-redirection -- adds res.redirect() capability
   * "connect-render":https://github.com/fengmk2/connect-render -- Template render helper using "ejs":https://github.com/visionmedia/ejs.
   * "connect-repl":https://github.com/langpavel/node-connect-repl -- Inject REPL into connect/express as middleware.
