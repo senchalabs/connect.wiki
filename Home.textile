@@ -14,6 +14,7 @@ h2. Contrib Middleware
   * "connect-diffable":https://github.com/plotnikoff/connect-diffable -- middleware that implements Google's Diffable client-side static files patching technique.
   * "connect-dynJson":https://github.com/futjikato/connect-dynJson -- router specialized to render data as json
   * "connect-ensure-login":https://github.com/jaredhanson/connect-ensure-login -- ensure that requests are authenticated
+  * "connect-error":https://github.com/damienklinnert/connect-error -- Smoothly pass errors through your connect application
   * "connect-flash":https://github.com/jaredhanson/connect-flash -- flash message middleware
   * "connect-googleapps":https://github.com/Shopify/connect-googleapps -- simple Google Apps single sign-on
   * "connect-gzip":https://github.com/nateps/connect-gzip -- Gzipping for static files and dynamic responses
