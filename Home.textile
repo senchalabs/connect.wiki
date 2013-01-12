@@ -38,6 +38,7 @@ h2. Contrib Middleware
   * "connect-sts":https://github.com/AF83/connect-sts -- Add "Strict-Transport-Security" header via a connect middleware.
   * "connect-swd":https://github.com/jaredhanson/connect-swd -- Simple Web Discovery (SWD) middleware
   * "connect-timeout":http://github.com/LearnBoost/connect-timeout -- Simple response timeouts middleware
+  * "connect-thumbs":https://github.com/inadarei/connect-thumbs - Simple and flexible image thumbnailing
   * "connect-useragent":https://github.com/visionmedia/connect-useragent -- tiny middleware to expose user-agent information as req.agent
   * "connect-views":https://github.com/eldargab/connect-views -- Serve your jades, markdowns, styluses, etc like a static files
   * "connect-sse":https://github.com/superjoe30/connect-sse -- Emit Server-Sent Events (EventSource)
