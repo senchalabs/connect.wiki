@@ -17,6 +17,7 @@ h2. Contrib Middleware
   * "connect-error":https://github.com/damienklinnert/connect-error -- Smoothly pass errors through your connect application
   * "connect-flash":https://github.com/jaredhanson/connect-flash -- flash message middleware
   * "connect-googleapps":https://github.com/Shopify/connect-googleapps -- simple Google Apps single sign-on
+  * "connect-gridfs":https://github.com/baryshev/connect-gridfs -- GridFS file server for Connect
   * "connect-gzip":https://github.com/nateps/connect-gzip -- Gzipping for static files and dynamic responses
   * "connect-i18n":https://github.com/masylum/connect-i18n/ -- Detect browser language and set up a locale
   * "connect-jade":https://github.com/Yitsushi/connect-jade -- Jade template render helper
