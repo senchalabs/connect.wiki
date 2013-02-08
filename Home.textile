@@ -12,7 +12,6 @@ h2. Contrib Middleware
   * "connect-compiler":https://github.com/dsc/connect-compiler -- Dynamically recompile derived files (like CoffeeScript to JS, YAML to JSON, or .js to .min.js) at serve-time.
   * "connect-cors":http://github.com/antono/connect-cors -- Support for cross origin AJAX requests ("CORS Spec":http://www.w3.org/TR/cors/)
   * "connect-diffable":https://github.com/plotnikoff/connect-diffable -- middleware that implements Google's Diffable client-side static files patching technique.
-  * "connect-dynJson":https://github.com/futjikato/connect-dynJson -- router specialized to render data as json
   * "connect-ensure-login":https://github.com/jaredhanson/connect-ensure-login -- ensure that requests are authenticated
   * "connect-error":https://github.com/damienklinnert/connect-error -- Smoothly pass errors through your connect application
   * "connect-flash":https://github.com/jaredhanson/connect-flash -- flash message middleware
