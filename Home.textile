@@ -88,3 +88,7 @@ h2. Software Built With Connect
 h2. Articles
 
   * "Middleware for NodeJS":http://tjholowaychuk.com/post/664516126/connect-middleware-for-nodejs - Connect introduction and performance benchmarks
+
+h2. Modules
+
+  * "session.socket.io \(SessionSockets\)":https://github.com/functioncallback/session.socket.io — Connect middleware sessions in socket.io
