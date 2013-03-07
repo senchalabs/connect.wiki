@@ -37,6 +37,7 @@ h2. Contrib Middleware
   * "connect-select":https://github.com/lloyd/connect-select -- Server side filtering of JSON responses using "JSONSelect":http://jsonselect.org
   * "connect-server":https://github.com/jaredhanson/connect-powered-by -- Sets or removes Server header
   * "connect-slashes":https://github.com/avinoamr/connect-slashes -- Trailing slash redirects
+  * "connect-static-expiry":https://github.com/paulwalker/connect-static-expiry -- Fingerprinted URLs/Cache Headers for static assets
   * "connect-sts":https://github.com/AF83/connect-sts -- Add "Strict-Transport-Security" header via a connect middleware.
   * "connect-swd":https://github.com/jaredhanson/connect-swd -- Simple Web Discovery (SWD) middleware
   * "connect-timeout":http://github.com/LearnBoost/connect-timeout -- Simple response timeouts middleware
