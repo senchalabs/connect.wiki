@@ -28,6 +28,7 @@ h2. Contrib Middleware
   * "connect-lrdd":https://github.com/jaredhanson/connect-lrdd -- Link-based Resource Descriptor Document (LRDD) middleware
   * "connect-method-override-get":https://github.com/nfriedly/connect-method-override-get -- a modified methodOverride that also works on GET requests.
   * "connect-mobile-detection":https://github.com/sprice/connect-mobile-detection -- Check useragent for mobile or tablet devices.
+  * "connect-modrewrite":https://github.com/tinganho/connect-modrewrite -- Modrewrite for connect.
   * "connect-no-www":https://github.com/vincentwoo/connect-no-www -- Super simple no-www redirection
   * "connect-powered-by":https://github.com/jaredhanson/connect-powered-by -- Sets or removes X-Powered-By header
   * "connect-ratelimit":https://github.com/dharmafly/connect-ratelimit -- Add rate limiting functionality for requesting client/servers
