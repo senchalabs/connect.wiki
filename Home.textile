@@ -14,6 +14,7 @@ h2. Contrib Middleware
   * "corser":https://github.com/agrueneberg/Corser -- Enable CORS (Cross-Origin Resource Sharing)
   * "node-cors":https://github.com/troygoode/node-cors -- Enable CORS with various options
   * "connect-diffable":https://github.com/plotnikoff/connect-diffable -- middleware that implements Google's Diffable client-side static files patching technique.
+  * "connect-domains":https://github.com/johnhenry/connect-domains -- middleware that adds domains and subdomains to request object.
   * "connect-ensure-login":https://github.com/jaredhanson/connect-ensure-login -- ensure that requests are authenticated
   * "connect-error":https://github.com/damienklinnert/connect-error -- Smoothly pass errors through your connect application
   * "connect-flash":https://github.com/jaredhanson/connect-flash -- flash message middleware
