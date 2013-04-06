@@ -82,6 +82,7 @@ h2. Session Stores
     * "connect-sqlite3":https://github.com/rawberg/connect-sqlite3 -- SQLite3 session store
     * "cookie-sessions":http://github.com/caolan/cookie-sessions -- Secure cookie-based session store
     * "nstore-session":http://github.com/creationix/nstore-session -- nStore session store
+    * "connect-multi-redis":https://github.com/robertkowalski/connect-multi-redis -- Manages multiple redis session stores. Failing over to the next if the current used disconnects. If every redis-host is down it changes to the builtin MemoryStore for sessions
 
 h2. Software Built With Connect
 
