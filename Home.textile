@@ -48,6 +48,7 @@ h2. Contrib Middleware
   * "connect-thumbs":https://github.com/inadarei/connect-thumbs - Simple and flexible image thumbnailing
   * "connect-useragent":https://github.com/visionmedia/connect-useragent -- tiny middleware to expose user-agent information as req.agent
   * "connect-views":https://github.com/eldargab/connect-views -- Serve your jades, markdowns, styluses, etc like a static files
+  * "connect-whitelist":https://github.com/johnhenry/connect-whitelist -- middleware that provides access to your application based on a list of pre-approvied IP addresses
   * "connect-sse":https://github.com/superjoe30/connect-sse -- Emit Server-Sent Events (EventSource)
   * "cookies":https://github.com/jed/cookies -- Signed and unsigned cookies using key rotation
   * "dispatch":http://github.com/caolan/dispatch -- Regular expression URL dispatcher
