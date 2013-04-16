@@ -68,6 +68,7 @@ h2. Contrib Middleware
   * "webmake-middleware":https://github.com/gillesruppert/webmake-middleware -- Make development with "Webmake":https://github.com/medikoo/modules-webmake straight-forward
   * "proxy":https://github.com/superjoe30/connect-proxy -- Mount another website onto yours. Works with http and https.
   * "node-errormailer":https://github.com/mcollina/node-errormailer -- Send an email for each error in your node app
+  * "connect-livereload":https://github.com/intesso/connect-livereload -- connect middleware for adding the livereload script to the response.
 
 h2. Session Stores
     * "connect-cassandra":http://github.com/b2msolutions/connect-cassandra -- Cassandra session store
