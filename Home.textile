@@ -1,4 +1,5 @@
 h2. Contrib Middleware  
+  * "connect-debounce":http://github.com/kof/connect-debounce -- Distributed debounced function execution ala underscore on per session basis as connect middleware.
   * "connect-acceptoverride":http://github.com/olalonde/connect-acceptoverride -- Override `Accept` header to `application/json` when URL ends with `.json`.
   * "connect-airbrake":http://github.com/thegoleffect/connect-airbrake -- Airbrake error reporting auto-setup middleware.
   * "connect-assetmanager":http://github.com/mape/connect-assetmanager -- Assetmanager which allows you to group/minify/manipulate your css/javascript.
