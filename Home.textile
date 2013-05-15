@@ -3,7 +3,7 @@ h2. Contrib Middleware
   * "connect-acceptoverride":http://github.com/olalonde/connect-acceptoverride -- Override `Accept` header to `application/json` when URL ends with `.json`.
   * "connect-airbrake":http://github.com/thegoleffect/connect-airbrake -- Airbrake error reporting auto-setup middleware.
   * "connect-assetmanager":http://github.com/mape/connect-assetmanager -- Assetmanager which allows you to group/minify/manipulate your css/javascript.
-  * "connect-assets":https://github.com/TrevorBurnham/connect-assets -- Transparent file compilation and dependency management for Node's connect framework in the spirit of the Rails 3.1 asset pipeline.
+  * "connect-assets":https://github.com/adunkman/connect-assets -- Transparent file compilation and dependency management for Node's connect framework in the spirit of the Rails 3.1 asset pipeline.
   * "connect-auth":http://github.com/ciaranj/connect-auth -- Authentication middleware (HTTP Basic/Digest, Twitter, Facebook, Yahoo, Github, FourSquare, Janrain/RPX, custom oauth provider etc.) 
   * "connect-b2g":https://github.com/topliceanu/connect-b2g -- delivers an Open Web App manifest file
   * "connect-basic-auth":http://github.com/sr/connect-basic-auth -- Basic auth support
