@@ -71,6 +71,7 @@ h2. Contrib Middleware
   * "proxy":https://github.com/superjoe30/connect-proxy -- Mount another website onto yours. Works with http and https.
   * "node-errormailer":https://github.com/mcollina/node-errormailer -- Send an email for each error in your node app
   * "connect-livereload":https://github.com/intesso/connect-livereload -- connect middleware for adding the livereload script to the response.
+  * "iproxy":https://github.com/discore/iproxy -- Full-stack, mountable image proxy
 
 h2. Session Stores
     * "connect-cassandra":http://github.com/b2msolutions/connect-cassandra -- Cassandra session store
