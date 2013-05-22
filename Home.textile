@@ -34,6 +34,7 @@ h2. Contrib Middleware
   * "connect-mobile-detection":https://github.com/sprice/connect-mobile-detection -- Check useragent for mobile or tablet devices.
   * "connect-modrewrite":https://github.com/tinganho/connect-modrewrite -- Modrewrite for connect.
   * "connect-no-www":https://github.com/vincentwoo/connect-no-www -- Super simple no-www redirection
+  * "connect-pause":https://github.com/flesler/connect-pause -- Connect/Express middleware to simulate latency for debugging
   * "connect-powered-by":https://github.com/jaredhanson/connect-powered-by -- Sets or removes X-Powered-By header
   * "connect-ratelimit":https://github.com/dharmafly/connect-ratelimit -- Add rate limiting functionality for requesting client/servers
   * "connect-redirection":https://github.com/jaredhanson/connect-redirection -- adds res.redirect() capability
