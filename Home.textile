@@ -78,6 +78,7 @@ h2. Contrib Middleware
 h2. Session Stores
     * "connect-cassandra":http://github.com/b2msolutions/connect-cassandra -- Cassandra session store
     * "connect-couchdb":http://github.com/tdebarochez/connect-couchdb -- CouchDB session store
+    * "connect-dynamodb":https://github.com/ca98am79/connect-dynamodb -- DynamoDB session store
     * "connect-mariasql":https://github.com/damianb/connect-mariasql -- MariaSQL session store
     * "connect-memcached":http://github.com/balor/connect-memcached -- Memcached session store
     * "connect-mongo":http://github.com/kcbanner/connect-mongo -- MongoDB session store
