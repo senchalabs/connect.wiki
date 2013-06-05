@@ -33,6 +33,7 @@ h2. Contrib Middleware
   * "connect-method-override-get":https://github.com/nfriedly/connect-method-override-get -- a modified methodOverride that also works on GET requests.
   * "connect-mobile-detection":https://github.com/sprice/connect-mobile-detection -- Check useragent for mobile or tablet devices.
   * "connect-modrewrite":https://github.com/tinganho/connect-modrewrite -- Modrewrite for connect.
+  * "connect-nano":https://github.com/jo/connect-nano -- req.nano, which passes session cookies to CouchDB and back again
   * "connect-no-www":https://github.com/vincentwoo/connect-no-www -- Super simple no-www redirection
   * "connect-pause":https://github.com/flesler/connect-pause -- Connect/Express middleware to simulate latency for debugging
   * "connect-powered-by":https://github.com/jaredhanson/connect-powered-by -- Sets or removes X-Powered-By header
