@@ -101,6 +101,7 @@ h2. Software Built With Connect
   * "SocketStream":https://github.com/socketstream
   * "RailwayJS":http://railwayjs.com/ -- Ruby on Rails inspired framework
   * "Chilly":http://chillyframework.com/ -- HTML 5 game development platform
+  * "sails.js":http://sailsjs.com/-- Realtime MVC framework with socket.io support
 
 h2. Articles
 
