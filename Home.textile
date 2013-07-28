@@ -76,7 +76,7 @@ h2. Contrib Middleware
   * "node-errormailer":https://github.com/mcollina/node-errormailer -- Send an email for each error in your node app
   * "connect-livereload":https://github.com/intesso/connect-livereload -- connect middleware for adding the livereload script to the response.
   * "iproxy":https://github.com/discore/iproxy -- Full-stack, mountable image proxy
-  * "partial-response-middleware":https://github.com/nemtsov/partial-response-middleware -- Express middleware for filtering-out parts of JSON responses based on the `fields` query-string; à la Google API's Partial Response.
+  * "express-partial-response":https://github.com/nemtsov/express-partial-response -- Express middleware for filtering-out parts of JSON responses based on the `fields` query-string; à la Google API's Partial Response.
 
 h2. Session Stores
     * "connect-cassandra":http://github.com/b2msolutions/connect-cassandra -- Cassandra session store
