@@ -93,6 +93,7 @@ h2. Session Stores
     * "connect-pg":http://github.com/jebas/connect-pg -- PostgreSQL session store
     * "connect-redis":http://github.com/visionmedia/connect-redis -- Redis session store
     * "connect-sqlite3":https://github.com/rawberg/connect-sqlite3 -- SQLite3 session store
+    * "connect-tedious":https://github.com/mcartoixa/connect-tedious -- SQL Server session store
     * "cookie-sessions":http://github.com/caolan/cookie-sessions -- Secure cookie-based session store
     * "nstore-session":http://github.com/creationix/nstore-session -- nStore session store
     * "connect-multi-redis":https://github.com/robertkowalski/connect-multi-redis -- Manages multiple Redis session stores. Fails over to the next working store if the current used disconnects. If every Redis host is down it changes to the builtin MemoryStore for sessions
