@@ -77,6 +77,7 @@ h2. Contrib Middleware
   * "connect-livereload":https://github.com/intesso/connect-livereload -- connect middleware for adding the livereload script to the response.
   * "iproxy":https://github.com/discore/iproxy -- Full-stack, mountable image proxy
   * "express-partial-response":https://github.com/nemtsov/express-partial-response -- Express middleware for filtering-out parts of JSON responses based on the `fields` query-string; à la Google API's Partial Response.
+  * "connect-owin":https://github.com/bbaia/connect-owin -- Connect middleware for Microsoft .NET using OWIN
 
 h2. Session Stores
     * "connect-cassandra":http://github.com/b2msolutions/connect-cassandra -- Cassandra session store
