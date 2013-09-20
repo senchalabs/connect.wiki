@@ -10,6 +10,7 @@ h2. Contrib Middleware
   * "connect-browser-logger":https://github.com/ethanl/connect-browser-logger -- Displays server-side logs in browser consoles
   * "connect-bruteforce":http://github.com/revington/connect-bruteforce -- Brute force prevention tool
   * "connect-cache":https://github.com/tdebarochez/connect-cache -- simple caching system
+  * "connect-cachify-static":https://github.com/code42day/connect-cachify-static -- generate unique URLs and long lasting cache headers for static files
   * "connect-compiler":https://github.com/dsc/connect-compiler -- Dynamically recompile derived files (like CoffeeScript to JS, YAML to JSON, or .js to .min.js) at serve-time.
   * "connect-conductor":https://github.com/gmurphey/connect-conductor -- Highly configurable routing middleware
   * "connect-cors":http://github.com/antono/connect-cors -- Support for cross origin AJAX requests ("CORS Spec":http://www.w3.org/TR/cors/)
@@ -23,6 +24,7 @@ h2. Contrib Middleware
   * "connect-googleapps":https://github.com/Shopify/connect-googleapps -- simple Google Apps single sign-on
   * "connect-gridfs":https://github.com/baryshev/connect-gridfs -- GridFS file server for Connect
   * "connect-gzip":https://github.com/nateps/connect-gzip -- Gzipping for static files and dynamic responses
+  * "connect-gzip-static":https://github.com/code42day/connect-gzip-static -- serve gzipped static files if available
   * "connect-history-api-fallback":https://github.com/bripkens/connect-history-api-fallback -- Fallback to index.html for applications that are using the HTML 5 history API
   * "connect-i18n":https://github.com/masylum/connect-i18n/ -- Detect browser language and set up a locale
   * "connect-injector":https://github.com/daffl/connect-injector -- Rewrite the content of any HTTP response
