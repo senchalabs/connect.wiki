@@ -11,6 +11,7 @@ h2. Contrib Middleware
   * "connect-bruteforce":http://github.com/revington/connect-bruteforce -- Brute force prevention tool
   * "connect-cache":https://github.com/tdebarochez/connect-cache -- simple caching system
   * "connect-cachify-static":https://github.com/code42day/connect-cachify-static -- generate unique URLs and long lasting cache headers for static files
+  * "connect-cleaner":https://github.com/alex4k/connect-cleaner -- simple URL cleaner and normalizer 
   * "connect-compiler":https://github.com/dsc/connect-compiler -- Dynamically recompile derived files (like CoffeeScript to JS, YAML to JSON, or .js to .min.js) at serve-time.
   * "connect-conductor":https://github.com/gmurphey/connect-conductor -- Highly configurable routing middleware
   * "connect-cors":http://github.com/antono/connect-cors -- Support for cross origin AJAX requests ("CORS Spec":http://www.w3.org/TR/cors/)
