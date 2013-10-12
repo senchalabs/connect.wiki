@@ -81,6 +81,7 @@ h2. Contrib Middleware
   * "iproxy":https://github.com/discore/iproxy -- Full-stack, mountable image proxy
   * "express-partial-response":https://github.com/nemtsov/express-partial-response -- Express middleware for filtering-out parts of JSON responses based on the `fields` query-string; à la Google API's Partial Response.
   * "connect-owin":https://github.com/bbaia/connect-owin -- Connect middleware for Microsoft .NET using OWIN
+  * "express-useragent":https://github.com/biggora/express-useragent -- Middleware exposing user-agent
 
 h2. Session Stores
     * "connect-cassandra":http://github.com/b2msolutions/connect-cassandra -- Cassandra session store
@@ -102,6 +103,7 @@ h2. Session Stores
     * "cookie-sessions":http://github.com/caolan/cookie-sessions -- Secure cookie-based session store
     * "nstore-session":http://github.com/creationix/nstore-session -- nStore session store
     * "connect-multi-redis":https://github.com/robertkowalski/connect-multi-redis -- Manages multiple Redis session stores. Fails over to the next working store if the current used disconnects. If every Redis host is down it changes to the builtin MemoryStore for sessions
+    * "connect-caminte":https://github.com/biggora/connect-caminte -- CrossDB session store (MongoDB, MySQL, PostgreSQL, MariaDB, SQLite)
 
 h2. Software Built With Connect
 
@@ -111,6 +113,7 @@ h2. Software Built With Connect
   * "RailwayJS":http://railwayjs.com/ -- Ruby on Rails inspired framework
   * "Chilly":http://chillyframework.com/ -- HTML 5 game development platform
   * "sails.js":http://sailsjs.com/-- Realtime MVC framework with socket.io support
+  * "TrinteJS":http://www.trintejs.com/-- Simple MVC framework
 
 h2. Articles
 
