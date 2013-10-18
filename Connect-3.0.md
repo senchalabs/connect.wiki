@@ -8,6 +8,8 @@
   - [st](https://github.com/isaacs/st)
   - [express-static-cache](https://github.com/expressjs/express-static-cache)
 - Remove limit middleware. No longer used by any of the parsers.
+- Limit connect to only a handler, not a server. 
+  `app().listen()` is only present for convenience and should not be used during production.
 
 ## Maybe
 
