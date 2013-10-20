@@ -2,6 +2,8 @@ Expected to be released after node v0.12 is released so we can drop node v0.8 su
 Deprecation warnings have been added to give developers time to migrate, specifically when using connect through express to avoid a major version bump.
 Please feel free to add any alternatives to removed middleware.
 
+## Backwards Compatibility Changes
+
 - Remove multipart middleware. By default, multipart downloads files to disk, which is deemed a security issue. Using multipart middleware as a stream (`defer`) became overly complex, and collaborators would rather have developers use a multipart parser directly. Since removing the `defer` option and only allowing developers to download multipart files to disk would cause concern, we opted to remove the entire multipart middleware instead. Use one of the following parsers or middleware instead:
   - [formidable](https://github.com/felixge/node-formidable)
   - [connect-multiparty](https://github.com/superjoe30/connect-multiparty) or [multiparty](https://github.com/superjoe30/node-multiparty)
@@ -12,8 +14,6 @@ Please feel free to add any alternatives to removed middleware.
 - Remove limit middleware. 
   No longer used by any of the parsers. 
   It didn't work properly for streams2, so it's better built into the parser.
-- Limit connect to only a function handler, not a server. 
-  `connect().listen()` is only present for convenience and should not be used during production.
 - Remove node 0.8 support. Connect 3 will be released after node v0.12 and will only support the latest 2 stable versions of node.
   - Remove `pause` utility
   - Remove any unnecessary patches in https://github.com/senchalabs/connect/blob/master/lib/patch.js
