@@ -5,7 +5,7 @@ Please feel free to add any alternatives to removed middleware.
 Note that if you're currently using `connect.bodyParser()`, 
 you will still get the deprecation warning for multipart.
 For now, you can ignore it since you should only see the warning message once at start up.
-If you want to avoid any warning messages, do this instead:
+If you want to avoid any warning messages, do this instead (which is what `connect.bodyParser()` will be in 3.0):
 
 ```
 app.use(connect.urlencoded())
