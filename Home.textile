@@ -82,6 +82,7 @@ h2. Contrib Middleware
   * "express-partial-response":https://github.com/nemtsov/express-partial-response -- Express middleware for filtering-out parts of JSON responses based on the `fields` query-string; à la Google API's Partial Response.
   * "connect-owin":https://github.com/bbaia/connect-owin -- Connect middleware for Microsoft .NET using OWIN
   * "express-useragent":https://github.com/biggora/express-useragent -- Middleware exposing user-agent
+  * "connect-combo":https://github.com/popomore/connect-combo -- assets combo middleware
 
 h2. Session Stores
     * "connect-cassandra":http://github.com/b2msolutions/connect-cassandra -- Cassandra session store
