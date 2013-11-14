@@ -91,6 +91,7 @@ h2. Session Stores
     * "connect-firebase":https://github.com/ca98am79/connect-firebase -- Firebase session store
     * "connect-mariasql":https://github.com/damianb/connect-mariasql -- MariaSQL session store
     * "connect-memcached":http://github.com/balor/connect-memcached -- Memcached session store
+    * "connect-mongo-store":https://github.com/kof/node-connect-mongo-store -- Mongodb session store, not ugly one
     * "connect-mongo":http://github.com/kcbanner/connect-mongo -- MongoDB session store
     * "connect-mongo-plus":https://github.com/edescourtis/connect-mongo-plus -- MongoDB session store with replica set support
     * "connect-mongodb":http://github.com/masylum/connect-mongodb -- MongoDB session store
