@@ -40,6 +40,7 @@ h2. Contrib Middleware
   * "connect-nano":https://github.com/jo/connect-nano -- req.nano, which passes session cookies to CouchDB and back again
   * "connect-no-www":https://github.com/vincentwoo/connect-no-www -- Super simple no-www redirection
   * "connect-pause":https://github.com/flesler/connect-pause -- Connect/Express middleware to simulate latency for debugging
+  * "connect-php":https://github.com/ddprrt/connect-php -- PHP middleware for connect's middleware stack. Parses and executes PHP files
   * "connect-powered-by":https://github.com/jaredhanson/connect-powered-by -- Sets or removes X-Powered-By header
   * "connect-ratelimit":https://github.com/dharmafly/connect-ratelimit -- Add rate limiting functionality for requesting client/servers
   * "connect-redirection":https://github.com/jaredhanson/connect-redirection -- adds res.redirect() capability
