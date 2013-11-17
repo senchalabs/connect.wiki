@@ -20,7 +20,6 @@ app.use(connect.json())
   - [connect-busboy](https://github.com/mscdex/connect-busboy) or [busboy](https://github.com/mscdex/busboy)
 - Remove staticCache. Use one of the following alternatives:
   - [st](https://github.com/isaacs/st)
-  - [express-static-cache](https://github.com/expressjs/express-static-cache)
 - Remove limit middleware. 
   No longer used by any of the parsers. 
   It doesn't work properly for streams2.
@@ -31,6 +30,3 @@ app.use(connect.json())
 ## Tentative Changes
 
 - Cookies - switch to [jed/cookies](https://github.com/jed/cookies) and [jed/keygrip](https://github.com/jed/keygrip). 
-- Cookie Sessions - extract into a separate module, use sane defaults as middleware.
-- Sessions - extract into a separate module, use sane defaults as middleware. 
-- CSRF - integrate into sessions more
