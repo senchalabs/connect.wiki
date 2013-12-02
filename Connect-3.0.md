@@ -23,6 +23,8 @@ app.use(connect.json())
 - Remove limit middleware. 
   No longer used by any of the parsers. 
   It doesn't work properly for streams2.
+  If you are looking for limit middleware but are not using any of the body parsing middleware,
+  you may be interested in [raw-body](https://github.com/stream-utils/raw-body).
 - Remove cookieParser. 
   Will be replaced with `cookies` instead using [cookies](http://github.com/jed/cookies).    It will be unnecessary for Express 4.0 users and optional for cookie sessions and sessions.
 - Remove connect [patches](https://github.com/senchalabs/connect/blob/master/lib/patch.js). 
