@@ -26,7 +26,14 @@ app.use(connect.json())
 - Remove node 0.8 support. Connect 3 will be released after node v0.12 and will only support the latest 2 stable versions of node.
   - Remove `pause` utility
   - Remove any unnecessary patches in https://github.com/senchalabs/connect/blob/master/lib/patch.js
-
-## Tentative Changes
-
-- Cookies - switch to [jed/cookies](https://github.com/jed/cookies) and [jed/keygrip](https://github.com/jed/keygrip). 
+  - Remove cookieParser. 
+    Will be replaced with `cookies` instead using [cookies](http://github.com/jed/cookies). 
+    It will be unnecessary for Express 4.0 users and optional for cookie sessions and sessions.
+  - Remove connect [patches](https://github.com/senchalabs/connect/blob/master/lib/patch.js). 
+    - Remove `header` event - just overwrite `.writeHead` instead
+    - Remove `res.headerSent` - use node's `.headersSent` property instead
+    - Remove `res.setHeader` patch - your framework (such as Express) should handle charsets.
+      `cookies` (the middleware, will be included in Express) will handle set-cookies.
+  - Deprecate basic-auth. It won't be removed, but no bug reports or PRs will be accepted anymore.
+    For any other use case, use [node-basic-auth](https://github.com/visionmedia/node-basic-auth).
+    
