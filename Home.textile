@@ -63,7 +63,8 @@ h2. Contrib Middleware
   * "cookies":https://github.com/jed/cookies -- Signed and unsigned cookies using key rotation
   * "dispatch":http://github.com/caolan/dispatch -- Regular expression URL dispatcher
   * "helmet":https://github.com/evilpacket/helmet -- Collection of middleware for security headers
-  * "http-rewrite":https://github.com/viart/http-rewrite-middleware -- Nginx-inspired (RegExp-based) HTTP Rewrite / Redirect middleware 
+  * "http-rewrite":https://github.com/viart/http-rewrite-middleware -- Nginx-inspired (RegExp-based) HTTP Rewrite / Redirect middleware
+  * "http-route-proxy":https://github.com/switer/http-route-proxy -- Convenient HTTP/HTTPS route proxy middleware for cross-domain request, request forward
   * "komainu":https://github.com/mrmarbles/komainu -- Lightweight, evented security middleware
   * "less":https://github.com/emberfeather/less.js-middleware -- LESS css middleware
   * "locale":https://github.com/jed/locale -- Browser locale negotiation for use with l10n
