@@ -125,7 +125,8 @@ h2. Software Built With Connect
 
 h2. Articles
 
-  * "Middleware for NodeJS":http://tjholowaychuk.com/post/664516126/connect-middleware-for-nodejs - Connect introduction and performance benchmarks
+  * "Middleware for NodeJS":https://web.archive.org/web/20130416021952/http://tjholowaychuk.com/post/664516126/connect-middleware-for-nodejs - Connect introduction and performance benchmarks
+  * "A short guide to Connect Middleware":http://stephensugden.com/middleware_guide/
 
 h2. Modules
 
