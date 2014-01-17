@@ -129,6 +129,7 @@ h2. Articles
   * "Just Connect it Already":http://howtonode.org/connect-it by Tim Caswell
   * "Middleware for NodeJS":https://web.archive.org/web/20130416021952/http://tjholowaychuk.com/post/664516126/connect-middleware-for-nodejs - Connect introduction and performance benchmarks by TJ Holowaychuk
   * "A short guide to Connect Middleware":http://stephensugden.com/middleware_guide/ by Stephen Sugden
+  * "Testing Connect middleware":http://bahmutov.calepin.co/testing-connect-middleware.html by Gleb Bahmutov
 
 h2. Modules
 
