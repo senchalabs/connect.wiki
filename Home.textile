@@ -8,6 +8,7 @@ h2. Contrib Middleware
   * "connect-b2g":https://github.com/topliceanu/connect-b2g -- delivers an Open Web App manifest file
   * "connect-basic-auth":http://github.com/sr/connect-basic-auth -- Basic auth support
   * "connect-browser-logger":https://github.com/ethanl/connect-browser-logger -- Displays server-side logs in browser consoles
+  * "connect-browser-sync":https://github.com/schmich/connect-browser-sync -- Adds automatic injection of "BrowserSync":https://github.com/shakyShane/browser-sync script tags into HTML pages.
   * "connect-bruteforce":http://github.com/revington/connect-bruteforce -- Brute force prevention tool
   * "connect-cache":https://github.com/tdebarochez/connect-cache -- simple caching system
   * "connect-cachify-static":https://github.com/code42day/connect-cachify-static -- generate unique URLs and long lasting cache headers for static files
