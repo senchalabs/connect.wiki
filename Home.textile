@@ -46,7 +46,6 @@ h2. Contrib Middleware
   * "connect-powered-by":https://github.com/jaredhanson/connect-powered-by -- Sets or removes X-Powered-By header
   * "connect-ratelimit":https://github.com/dharmafly/connect-ratelimit -- Add rate limiting functionality for requesting client/servers
   * "connect-redirection":https://github.com/jaredhanson/connect-redirection -- adds res.redirect() capability
-  * "connect-rethinkdb":https://github.com/guillaumervls/connect-rethinkdb -- RethinkDB session store for Connect
   * "connect-render":https://github.com/fengmk2/connect-render -- Template render helper using "ejs":https://github.com/visionmedia/ejs.
   * "connect-repl":https://github.com/langpavel/node-connect-repl -- Inject REPL into connect/express as middleware.
   * "connect-rest":https://github.com/imrefazekas/connect-rest -- Build REST API on connect as middleware
@@ -107,6 +106,7 @@ h2. Session Stores
     * "connect-orientdb":https://github.com/ffissore/connect-orientdb -- OrientDB session store
     * "connect-pg":http://github.com/jebas/connect-pg -- PostgreSQL session store
     * "connect-redis":http://github.com/visionmedia/connect-redis -- Redis session store
+    * "connect-rethinkdb":https://github.com/guillaumervls/connect-rethinkdb -- RethinkDB session store for Connect
     * "connect-riak-sessions":https://github.com/randysecrist/connect-riak-sessions -- Riak session store
     * "connect-sqlite3":https://github.com/rawberg/connect-sqlite3 -- SQLite3 session store
     * "connect-tedious":https://github.com/mcartoixa/connect-tedious -- SQL Server session store
