@@ -62,7 +62,7 @@ h2. Contrib Middleware
   * "connect-useragent":https://github.com/visionmedia/connect-useragent -- tiny middleware to expose user-agent information as req.agent
   * "connect-views":https://github.com/eldargab/connect-views -- Serve your jades, markdowns, styluses, etc like a static files
   * "connect-whitelist":https://github.com/johnhenry/connect-whitelist -- middleware that provides access to your application based on a list of pre-approvied IP addresses
-  * "connect-sse":https://github.com/superjoe30/connect-sse -- Emit Server-Sent Events (EventSource)
+  * "connect-sse":https://github.com/andrewrk/connect-sse -- Emit Server-Sent Events (EventSource)
   * "cookies":https://github.com/jed/cookies -- Signed and unsigned cookies using key rotation
   * "dispatch":http://github.com/caolan/dispatch -- Regular expression URL dispatcher
   * "helmet":https://github.com/evilpacket/helmet -- Collection of middleware for security headers
@@ -81,7 +81,7 @@ h2. Contrib Middleware
   * "uglify-js-middleware":https://github.com/JakeWharton/uglify-js-middleware -- middleware which will automatically uglify (compress) your JS files
   * "urlrouter":https://github.com/fengmk2/urlrouter -- http url router, `connect` missing router middleware
   * "webmake-middleware":https://github.com/gillesruppert/webmake-middleware -- Make development with "Webmake":https://github.com/medikoo/modules-webmake straight-forward
-  * "proxy":https://github.com/superjoe30/connect-proxy -- Mount another website onto yours. Works with http and https.
+  * "proxy":https://github.com/andrewrk/connect-proxy -- Mount another website onto yours. Works with http and https.
   * "node-errormailer":https://github.com/mcollina/node-errormailer -- Send an email for each error in your node app
   * "connect-livereload":https://github.com/intesso/connect-livereload -- connect middleware for adding the livereload script to the response.
   * "iproxy":https://github.com/discore/iproxy -- Full-stack, mountable image proxy
@@ -89,6 +89,8 @@ h2. Contrib Middleware
   * "connect-owin":https://github.com/bbaia/connect-owin -- Connect middleware for Microsoft .NET using OWIN
   * "express-useragent":https://github.com/biggora/express-useragent -- Middleware exposing user-agent
   * "connect-combo":https://github.com/popomore/connect-combo -- assets combo middleware
+  * "connect-multiparty":https://github.com/andrewrk/connect-multiparty -- parse multipart-form data requests
+  * "connect-nocache":https://github.com/andrewrk/connect-nocache -- insert no cache headers
 
 h2. Session Stores
     * "connect-cassandra":http://github.com/b2msolutions/connect-cassandra -- Cassandra session store
