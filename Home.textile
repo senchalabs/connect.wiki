@@ -35,6 +35,7 @@ h2. Contrib Middleware
   * "connect-jade":https://github.com/Yitsushi/connect-jade -- Jade template render helper
   * "connect-jsonp":http://github.com/steelThread/connect-jsonp -- JSONP middleware
   * "connect-jsonrpc":http://github.com/visionmedia/connect-jsonrpc -- JSON-RPC 2.0 connect middleware
+  * "connect-lint":https://github.com/westlane/connect-lint -- Detect code quality for rendered Javascript and CSS
   * "connect-lrdd":https://github.com/jaredhanson/connect-lrdd -- Link-based Resource Descriptor Document (LRDD) middleware
   * "connect-memorize":https://github.com/panrafal/connect-memorize -- Store responses as files, serve them when offline
   * "connect-method-override-get":https://github.com/nfriedly/connect-method-override-get -- a modified methodOverride that also works on GET requests.
