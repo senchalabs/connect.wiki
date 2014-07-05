@@ -111,6 +111,7 @@ h2. Session Stores
     * "connect-orientdb":https://github.com/ffissore/connect-orientdb -- OrientDB session store
     * "connect-pg":http://github.com/jebas/connect-pg -- PostgreSQL session store
     * "connect-redis":http://github.com/visionmedia/connect-redis -- Redis session store
+    * "connect-redis-crypto":http://github.com/jas-/connect-redis-crypto -- Redis session store w/ crypto support
     * "connect-rethinkdb":https://github.com/guillaumervls/connect-rethinkdb -- RethinkDB session store for Connect
     * "connect-riak-sessions":https://github.com/randysecrist/connect-riak-sessions -- Riak session store
     * "connect-sqlite3":https://github.com/rawberg/connect-sqlite3 -- SQLite3 session store
