@@ -93,6 +93,8 @@ h2. Contrib Middleware
   * "connect-combo":https://github.com/popomore/connect-combo -- assets combo middleware
   * "connect-multiparty":https://github.com/andrewrk/connect-multiparty -- parse multipart-form data requests
   * "connect-nocache":https://github.com/andrewrk/connect-nocache -- insert no cache headers
+  * "express-switch":https://github.com/B3rn475/express-switch -- express-switch is a pattern matching middleware 
+  * "express-formwork":https://github.com/B3rn475/express-formwork -- a completely asynchronous middleware for form validation and sanitization based on [validator] (https://github.com/chriso/validator.js)
 
 h2. Session Stores
     * "connect-cassandra":http://github.com/b2msolutions/connect-cassandra -- Cassandra session store
